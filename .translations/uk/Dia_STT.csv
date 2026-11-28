@@ -122,7 +122,7 @@
 "Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:222","Alle klar, hier ist die Liste. Sie sollen sich mit dem Liefern beeilen.","Добре. Ось він. І скажи їм, щоб поквапилися з вантажем.","","False","STT_301_IAN_GETLIST_Info_13_02","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:237","Es muss hier irgendwo ein Nest der Minecrawler geben.","Десь тут має бути лігво повзунів.","","False","STT_301_IAN_NEST.description","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:251","Es muss hier irgendwo ein Nest der Minecrawler geben.","Десь тут має бути лігво повзунів.","","False","STT_301_IAN_NEST_Info_15_01","",""
-"Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:252","Hier gibt's wahrscheinlich Dutzende von Nestern.","Тут є щонайменше десяток гнізд.","","","STT_301_IAN_NEST_Info_13_02","",""
+"Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:252","Hier gibt's wahrscheinlich Dutzende von Nestern.","Тут є щонайменше десяток лігв.","","False","STT_301_IAN_NEST_Info_13_02","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:253","Hör zu, ich muss zu diesem Nest...","Слухай, я повинен якомога швидше знайти лігво...","","False","STT_301_IAN_NEST_Info_15_03","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:254","Ich habe jetzt keine Zeit, mich darum zu kümmern. Unser Stampfer ist kaputt. Vor ein paar Stunden ist das Zahnrad gebrochen.","Я не маю на це часу! Кілька годин тому зламалася наша дробарка. Зубчатий триб розлетівся на друзки.","","False","STT_301_IAN_NEST_Info_13_04","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_301_Ian.d:255","Ich hab' noch keine Idee, wo ich ein neues herbekommen kann.","І я не маю жодного уявлення, де знайти новий.","","False","STT_301_IAN_NEST_Info_13_05","",""
