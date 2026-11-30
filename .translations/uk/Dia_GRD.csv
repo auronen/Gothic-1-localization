@@ -238,7 +238,7 @@
 "Scripts/content/Story/MISSIONS/DIA_GRD_219_Stone.d:498","So, das Amulett ist fertig, und ich muss sagen, es ist mir gut gelungen. Somit ist die Schuld beglichen.","Добре, амулет готовий. Мушу визнати, що вийшло досить гарно. Будь ласка, тепер ми квити.","","False","DIA_GRD_219_Stone7_06_03","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:24","Wir sehen uns.","Побачимося.","","","Info_Bloodwyn_EXIT_Schutzgeld_15_00","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:27","Pass gut auf dich auf, Kleiner!","Тримайся, старий!","","False","Info_Bloodwyn_EXIT_Schutzgeld_08_01","",""
-"Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:31","Mach dir keine Sorgen, während du hier im Lager bist! Wir passen auf dich auf.","Тобі не потрібно ні про що турбуватися в таборі. Ми будемо наглядати за тобою.","","False","Info_Bloodwyn_EXIT_Schutzgeld_08_02","",""
+"Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:31","Mach dir keine Sorgen, während du hier im Lager bist! Wir passen auf dich auf.","Тобі не потрібно ні про що турбуватися в таборі. Ми будемо стежити за тобою.","","False","Info_Bloodwyn_EXIT_Schutzgeld_08_02","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:59","Hey du!","Гей, ти!","","","Info_Bloodwyn_Hello_08_00","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:60","Redest du mit mir?","Ти розмовляєш зі мною?","","","Info_Bloodwyn_Hello_15_01","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:61","Ich will dich warnen! Jemand wie du hat hier schnell Ärger am Hals!","Я тебе попереджаю! Такі люди, як ти, можуть легко потрапити в біду!","","","Info_Bloodwyn_Hello_08_02","",""
