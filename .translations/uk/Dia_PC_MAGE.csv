@@ -54,7 +54,7 @@
 "Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:372","Du mußt außerdem dem Alten Lager angehören. Ich kann mir nicht vorstellen, dass Corristo ein Mitglied eines anderen Lagers als Lehrling akzeptiert.","Та, звісно, спочатку тебе мають прийняти до Старого табору. Коррісто неохоче дивиться на людей з інших фракцій.","","False","DIA_Milten_WannaMage_02_03","",""
 "Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:406","Sei gegrüßt! Mein Freund Lester aus dem Sumpflager hat mir von deinen großen Taten dort erzählt!","Вітання! Мій друг Лестер із Табору на Болоті повідомив мені про твої надзвичайні вчинки!","","False","Info_Milten_SHWAIT_02_01","",""
 "Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:407","Ich bin beeindruckt. Du bist sehr stark geworden.","Я вражений. Ти став дуже сильним.","","False","Info_Milten_SHWAIT_02_02","",""
-"Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:408","Man tut, was man kann.","Я роблю все, що можу.","","","Info_Milten_SHWAIT_15_03","",""
+"Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:408","Man tut, was man kann.","Я роблю усе, що можу.","","False","Info_Milten_SHWAIT_15_03","",""
 "Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:409","Ja, ja, immer bescheiden, was?","Ах, завжди скромний, так?","","False","Info_Milten_SHWAIT_02_04","",""
 "Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:421","Ich habe Gorn getroffen","Я зустрів Ґорна.","","","Info_Milten_SHGORN.description","",""
 "Scripts/content/Story/MISSIONS/DIA_Pc_Mage.d:434","Ich habe Gorn getroffen.","Я зустрів Ґорна.","","","Info_Milten_SHGORN_15_01","",""
