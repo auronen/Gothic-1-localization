@@ -566,7 +566,7 @@
 "Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:64","Wer hat hier das Sagen?","Хто тут головний?","","","Info_Vlk_1_WichtigePersonen.description","",""
 "Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:74","Wer hat hier das Sagen?","Хто тут головний?","","","Info_Vlk_1_WichtigePersonen_15_00","",""
 "Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:75","Die Erzbarone. Sie organisieren den Erzaustausch mit dem König. Je höher du stehst, desto mehr bekommst du.","Барони. Саме вони організовують обмін руди з королем. Чим важливіший ти, тим більше з товарів ти отримуєш.","","False","Info_Vlk_1_WichtigePersonen_01_01","",""
-"Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:87","Gibt es hier noch was interessanteres als Hütten?","Є на що подивитись окрім цих хат?","","False","Info_Vlk_1_DasLager.description","",""
+"Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:87","Gibt es hier noch was interessanteres als Hütten?","Є на що подивитися окрім цих хат?","","False","Info_Vlk_1_DasLager.description","",""
 "Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:97","Gibt es hier noch irgendwas interessanteres als Hütten?","Є на що подивитись окрім цих хат?","","False","Info_Vlk_1_DasLager_15_00","",""
 "Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:98","Abends kannst du dir in der Arena ansehen, wie sich die Gardisten gegenseitig die Fresse polieren.","Ввечері можна зазирнути на арену, подивитися, як вартівники ламають один одному кістки.","","False","Info_Vlk_1_DasLager_01_01","",""
 "Scripts/content/Story/B/B_AssignAmbientInfos_Vlk_1.d:99","Das ist den Eintritt glatt wert.","Чудове видовище. Варте кожної брилки руди.","","False","Info_Vlk_1_DasLager_01_02","",""
