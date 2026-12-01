@@ -254,7 +254,7 @@
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:86","Soll das eine Drohung sein?","Погрожуєш мені?","","","Info_Bloodwyn_SollDrohungSein_15_00","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:87","Im Gegenteil! Es ist ein Freundschaftsangebot!","Навпаки! Пропоную тобі допомогу!","","","Info_Bloodwyn_SollDrohungSein_08_01","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:92","Warum nicht. An wie viel Erz hast du denn gedacht?","Чому ні? Скільки я маю тобі заплатити?","","","Info_Bloodwyn_Hello_HowMuch_15_01","",""
-"Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:93","Nicht viel. 10 Erz, mehr brauche ich nicht.","Небагато. Десять брилок руди.","","False","Info_Bloodwyn_Hello_HowMuch_08_02","",""
+"Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:93","Nicht viel. 10 Erz, mehr brauche ich nicht.","Небагато. Всього навсього десять брилок руди.","","False","Info_Bloodwyn_Hello_HowMuch_08_02","",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:96","Ich habe gerade keine 10 Erz.","Я не маю стільки з собою.","","","Info_Bloodwyn_Hello.Info_Bloodwyn_Hello_NotNow","Info_AddChoice",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:99","Hier hast du das Erz. Ich kann Freunde brauchen.","Будь ласка, ось руда. Друзів ніколи не буває забагато.","","","Info_Bloodwyn_Hello.Info_Bloodwyn_Hello_OkTakeIt","Info_AddChoice",""
 "Scripts/content/Story/MISSIONS/DIA_GRD_233_Bloodwyn.d:106","Hier hast du das Erz. Ich kann Freunde gebrauchen.","Прошу, ось руда. Друзів ніколи не буває забагато.","","False","Info_Bloodwyn_Hello_OkTakeIt_15_00","",""
