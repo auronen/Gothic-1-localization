@@ -48,7 +48,7 @@
 "Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:68","Ich kann dir helfen, den Almanach zurückbringen.","Я можу допомогти тобі повернути ту книгу.","","","Nov_1300_Talas_HELP_Info_15_01","",""
 "Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:69","Wirklich? Goblins haben mich überfallen! Und jetzt soll ich wieder zu ihnen gehen und das Buch zurückbringen!","Справді? Мене пограбували гобліни! І тепер треба знайти їх і повернути книгу!","","False","Nov_1300_Talas_HELP_Info_02_02","",""
 "Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:70","Ich mache dir einen Vorschlag. Ich zeige dir den Weg zum Almanach und du holst ihn zurück.","У мене є ідея: я покажу тобі, де альманах, і ти його повернеш.","","False","Nov_1300_Talas_HELP_Info_02_03","",""
-"Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:73","Einverstanden","Згода.","","False","Nov_1300_Talas_HELP.Nov_1300_Talas_HELP_OK","Info_AddChoice",""
+"Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:73","Einverstanden","Я згоден.","","False","Nov_1300_Talas_HELP.Nov_1300_Talas_HELP_OK","Info_AddChoice",""
 "Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:74","Das kostet dich 30 Erz","Це буде коштувати тобі 30 брилок.","","False","Nov_1300_Talas_HELP.Nov_1300_Talas_HELP_BRING","Info_AddChoice",""
 "Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:75","Gib mir 50 Erz und ich bin dabei","Я піду з тобою за... 50 брилок руди.","","","Nov_1300_Talas_HELP.Nov_1300_Talas_HELP_MORE","Info_AddChoice",""
 "Scripts/content/Story/MISSIONS/DIA_Nov_1300_Talas.d:80","Einverstanden.","Я згоден.","","","Nov_1300_Talas_HELP_OK_15_01","",""
