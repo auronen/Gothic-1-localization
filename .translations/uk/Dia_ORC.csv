@@ -100,7 +100,7 @@
 "Scripts/content/Story/MISSIONS/DIA_ORC_HighPriest5.d:35","UMKEEEHREN MUSST DU HIEEER!!!","ТИ МУСИШ ПОВЕРНУТИ НАЗАД!","","","Info_HighPriest5_17_01","",""
 "Scripts/content/Story/MISSIONS/DIA_ORC_HighPriest5.d:36","NIEEEMAND DARF DIE RUHEEE MEINEEES MEEEISTERS STÖÖÖÖREN!!!","НІХТО НЕ МОЖЕ ПОТРИВОЖИТИ СОН МОГО ПАНА!","","","Info_HighPriest5_17_02","",""
 "Scripts/content/Story/MISSIONS/DIA_ORC_HighPriest5.d:37","Irrtum, dein SCHLÄFER wird schon bald hellwach sein!","О ні, ти помиляєшся! СКОРО ТВІЙ СПЛЯЧИЙ ПРОКИНЕТЬСЯ!","","","Info_HighPriest5_15_03","",""
-"Scripts/content/Story/MISSIONS/DIA_ORC_HighPriest5.d:68","Verdammt! Ich bewirke nicht den geringsten Schaden! Ich brauche eine andere ...","Прокляття! Я зовсім не завдаю шкоди! Мені потрібна інша...","","False","Info_HighPriest5FAILED_15_01","",""
+"Scripts/content/Story/MISSIONS/DIA_ORC_HighPriest5.d:68","Verdammt! Ich bewirke nicht den geringsten Schaden! Ich brauche eine andere ...","Прокляття! Я зовсім не завдаю шкоди! Мені потрібна інша зброя...","","False","Info_HighPriest5FAILED_15_01","",""
 "Scripts/content/Story/MISSIONS/DIA_ORC_HighPriest5.d:69","NUUUUN WIIIIRST DUUUU STEEEERBEEEEEN!!!!!","ТЕПЕР ТИ ПОМРЕШ!","","False","Info_HighPriest5FAILED_17_02","",""
 "Scripts/content/Story/MISSIONS/DIA_ORC_HighPriest5.d:70","Nichts wie weg hier!","Треба тікати звідси якнайшвидше!","","False","Info_HighPriest5FAILED_15_03","",""
 "Scripts/content/Story/MISSIONS/DIA_ORC_Shaman.d:53","Dank schulden, Fremder.","Дякую тобі, чужинець.","","False","Info_OrcShaman_THX_17_01","",""
