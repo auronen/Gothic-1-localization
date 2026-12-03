@@ -175,7 +175,7 @@
 "Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:86","Warum will er dir die Waffe nicht mehr verkaufen?","Чому Фіск не продасть тобі цю зброю?","","","DIA_Whistler_Favour.DIA_Whistler_Favour_WhyNotSell","Info_AddChoice",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:91","Okay, her mit den 100 Erzbrocken. Ich hol' das Ding.","Добре. Давай свої 100 брилок, і я подбаю про це.","","","DIA_Whistler_Favour_Ok_15_00","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:92","Hier hast du sie. Kommt direkt zu mir zurück!","Тримай. Тільки хутко!","","","DIA_Whistler_Favour_Ok_11_01","",""
-"Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:116","Hast du mal daran gedacht, dass ich einfach mit dem Erz durchbrennen könnte ...?","А ти не думав, що я можу просто втекти з твоєю рудою?","","False","DIA_Whistler_Favour_OreAway_15_00","",""
+"Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:116","Hast du mal daran gedacht, dass ich einfach mit dem Erz durchbrennen könnte ...?","А ти не думав, що я можу просто втекти з рудою?","","False","DIA_Whistler_Favour_OreAway_15_00","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:117","Vergiss nicht: Die Kolonie ist klein! Wenn du mit dem Erz durchbrennst, finde ich dich!","Не забувай: колонія маленька! Якщо втечеш з рудою — я тебе знайду!","","False","DIA_Whistler_Favour_OreAway_11_01","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:122","Warum will er dir die Waffe nicht mehr verkaufen?","Чому Фіск не продасть тобі цю зброю?","","","DIA_Whistler_Favour_WhyNotSell_15_00","",""
 "Scripts/content/Story/MISSIONS/DIA_Stt_309_Whistler.d:123","Wir hatten eine kleine Meinungsverschiedenheit.","Ми трохи посперечалися.","","","DIA_Whistler_Favour_WhyNotSell_11_01","",""
