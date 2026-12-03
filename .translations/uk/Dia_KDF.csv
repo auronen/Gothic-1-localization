@@ -251,7 +251,7 @@
 "Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:451","Ich verstehe nicht!","Я не розумію!","","False","Info_Xardas_RETURN_15_11","",""
 "Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:452","War es nicht die Zerstörung der Barriere, weswegen du mich aufgesucht hast?","Ти просив мене допомогти тобі знищити бар'єр, так чи ні?","","False","Info_Xardas_RETURN_14_12","",""
 "Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:453","Richtig, aber ...","Так, але...","","","Info_Xardas_RETURN_15_13","",""
-"Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:454","DANN GEH! Es ist schon genug Zeit verstrichen! Geh und such die Antwort im unterirdischen Tempel!","ТАК ІДИ! Вже достатньо часу витрачено! Йди до підземного храму! Там ти знайдеш відповідь!","","","Info_Xardas_RETURN_14_14","",""
+"Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:454","DANN GEH! Es ist schon genug Zeit verstrichen! Geh und such die Antwort im unterirdischen Tempel!","ТАК ІДИ! Вже достатньо часу витрачено! Іди до підземного храму! Там ти знайдеш відповідь!","","False","Info_Xardas_RETURN_14_14","",""
 "Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:476","Ich habe einen Weg in den unterirdischen Tempel gefunden!","Я знайшов дорогу до підземного храму!","","","Info_Xardas_FOUNDTEMPLE.description","",""
 "Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:489","Ich habe einen Weg in den unterirdischen Tempel gefunden!","Я знайшов дорогу до підземного храму!","","","Info_Xardas_FOUNDTEMPLE_15_01","",""
 "Scripts/content/Story/MISSIONS/DIA_Kdf_404_Xardas.d:490","DU HAST ... DU ... Bemerkenswert!","ЗНАЙШОВ... дивовижно!","","False","Info_Xardas_FOUNDTEMPLE_14_02","",""
