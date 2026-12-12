@@ -1454,7 +1454,7 @@
 "Scripts/content/Items/MissionItems_1.d:1705","","","","","theriddle6.text[3]","",""
 "Scripts/content/Items/MissionItems_1.d:1706","","","","","theriddle6.text[4]","",""
 "Scripts/content/Items/MissionItems_1.d:1712","Chromanin","Хроманін","","False","theriddle6_1","",""
-"","Ich glaub', ich hab' ihn gefunden. Er ist Futter für die Ratten... Aargh... Einen von uns umzubringen war dein letzter Fehler!","Здається, я його знайшов. Годує щурів... Ааарґ... Вбити одного з нас було твоєю останньою помилкою!","","False","theriddle_tot_15_01","",""
+"","Ich glaub', ich hab' ihn gefunden. Er ist Futter für die Ratten... Aargh... Einen von uns umzubringen war dein letzter Fehler!","Здається, я його знайшов. Тепер він стане поживою для щурів... Ааарх... Вбити одного з нас було твоєю останньою помилкою!","","False","theriddle_tot_15_01","",""
 "Scripts/content/Items/MissionItems_2.d:14","Fokuskarte von Y'Berion","Мапа І'Беріона","","False","ItWrFocusmapPsi.name","",""
 "Scripts/content/Items/MissionItems_2.d:28","","","","","ItWrFocusmapPsi.text[0]","",""
 "Scripts/content/Items/MissionItems_2.d:29","Auf dieser Karte ist der Weg zum","Ця мапа показує розташування каменю","","False","ItWrFocusmapPsi.text[1]","",""
