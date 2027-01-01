@@ -12,7 +12,7 @@
 "Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:132","Und was tust du?","І що ти робиш?","","","DIA_Caine_Job.description","",""
 "Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:145","Und was tust du?","І що ти робиш?","","","DIA_Caine_Job_15_00","",""
 "Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:146","Ich helfe meinem Meister bei der Aufbereitung der alchimistischen Substanzen.","Я допомагаю своєму майстру з його чарівними еліксирами.","","False","DIA_Caine_Job_13_01","",""
-"Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:147","Im wesentlichen Sumpfkraut und Minecrawlersekret. Vor allem das Sekret braucht er dringend.","Здебільшого з болотною травою та виділеннями повзунів. До речі, моєму майстру терміново необхідні ці виділення.","","False","DIA_Caine_Job_13_02","",""
+"Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:147","Im wesentlichen Sumpfkraut und Minecrawlersekret. Vor allem das Sekret braucht er dringend.","Здебільшого з болотною травою та секрецією повзунів. До речі, моєму майстру терміново необхідні ці виділення.","","False","DIA_Caine_Job_13_02","",""
 "Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:159","Wo bekomme ich das Sekret der Minecrawler?","Де можна взяти цю... секрецію повзунів?","","False","DIA_Caine_WoSekret.description","",""
 "Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:172","Wo bekomme ich das Sekret der Minecrawler?","Де можна взяти цю... секрецію повзунів?","","False","DIA_Caine_WoSekret_15_00","",""
 "Scripts/content/Story/MISSIONS/DIA_NOV_1301_Caine.d:173","Crawler findest du in der Alten Mine. Aber du musst wissen wie du ihnen das Sekret abzapfst.","Стара копальня повна повзунів, ти вже маєш знати, як добути їхню секрецію.","","False","DIA_Caine_WoSekret_13_01","",""
